@@ -2,6 +2,7 @@
 file_name: 1286-0049-00001304_7b0320.ota
 source_file_name: SN-TLSR8656-BASICZB1GSP-01-v1.3.4.ota
 source_url: https://github.com/user-attachments/files/35588921/SN-TLSR8656-BASICZB1GSP-01-v1.3.4.zip
+pull_request: 424
 release_notes: |-
   Improvements and Bug Fixes：
   1.Improved power monitoring data reporting.
