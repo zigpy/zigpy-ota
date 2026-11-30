@@ -2,6 +2,7 @@
 file_name: 1286-200E-00001008_41b0a2.ota
 source_file_name: SN-TLSR8258-TP-01-v1.0.8.ota
 source_url: https://github.com/user-attachments/files/35589103/SN-TLSR8258-TP-01-v1.0.8.zip
+pull_request: 426
 release_notes: |-
   Update the SONOFF TP-WGZBA thermostat to firmware version 1.0.8.
 
