@@ -2,6 +2,7 @@
 file_name: FA2C-1010-00010001_dc5ed2.ota
 source_file_name: alurix-lamp.ota
 source_url: https://ota.alurix.io/zigbee/1.0.1/alurix-lamp.ota
+pull_request: 428
 release_notes: |-
   First public release of the Alurix Smart Lamp Kit Zigbee firmware.
 
