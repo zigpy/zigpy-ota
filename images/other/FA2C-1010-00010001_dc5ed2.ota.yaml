@@ -1,0 +1,16 @@
+# OTA metadata
+file_name: FA2C-1010-00010001_dc5ed2.ota
+source_file_name: alurix-lamp.ota
+source_url: https://ota.alurix.io/zigbee/1.0.1/alurix-lamp.ota
+release_notes: |-
+  First public release of the Alurix Smart Lamp Kit Zigbee firmware.
+
+  - Identify and Trigger Effect: running Identify from Home Assistant ZHA now blinks the lamp so you can easily locate the unit you are configuring.
+  - Physical button presses reported to your Zigbee coordinator.
+  - Removing the lamp in your coordinator allows immediate re-pairing.
+  - Fixes for scene recall, transitions, color handling, and thermal-fault behavior.
+  - Continued update checks after restarts, with clearer update error messages.
+manufacturer_names:
+  - Alurix
+model_names:
+  - Alurix-Lamp-01
