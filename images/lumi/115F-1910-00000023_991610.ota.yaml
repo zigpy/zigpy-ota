@@ -1,0 +1,10 @@
+# OTA metadata
+file_name: 115F-1910-00000023_991610.ota
+source_file_name: 20260113072905_OTA_lumi.switch.acn047_0.0.0_0035_20260105_C895E8.ota
+source_url: https://cdn.aqara.com/cdn/opencloud-product/mainland/product-firmware/prd/lumi.switch.acn047/20260113072905_OTA_lumi.switch.acn047_0.0.0_0035_20260105_C895E8.ota
+release_notes: |-
+  Aqara official update log: "1.Fix known bugs" (releaseDate 2026-03-09; regions au/cn/eu/kr/ru/us)
+manufacturer_names:
+  - Aqara
+model_names:
+  - lumi.switch.acn047
