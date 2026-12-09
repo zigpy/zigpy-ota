@@ -1,0 +1,23 @@
+# OTA metadata
+file_name: 122F-0101-01020307_e8fdfa.ota
+source_file_name: VZM31-SN_3.07.ota
+source_url: https://files.inovelli.com/firmware/VZM31-SN/Production/3.07/VZM31-SN_3.07.ota
+release_notes: |-
+  Added Parameter P165 – Dumb Detection Level
+  Range: 0–4
+  Default: 0If the Dumb Switch function is not working properly, start with a value of 0 and increase the level until the Dumb Switch function operates normally.
+  **Add a quick configuration parameter operation:
+
+  When Switch Type = Aux
+
+  Cycle through: “Aux switch detection level”
+  Action: Hold Up + Tap Config (9x)
+  LED Indicator: Yellow
+  When Switch Type = Dumb
+
+  Cycle through: “Dumb detection level”
+  Action: Hold Up + Tap Config (9x)
+  LED Indicator: Purple
+  Zigbee Scene Tables
+  ** Set number of Zigbee Scene tables to 15
+  ** Default value was: 3
