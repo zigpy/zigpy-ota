@@ -2,6 +2,7 @@
 file_name: 122F-0101-01020307_e8fdfa.ota
 source_file_name: VZM31-SN_3.07.ota
 source_url: https://files.inovelli.com/firmware/VZM31-SN/Production/3.07/VZM31-SN_3.07.ota
+pull_request: 439
 release_notes: |-
   Added Parameter P165 – Dumb Detection Level
   Range: 0–4
