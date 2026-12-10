@@ -9,3 +9,4 @@ release_notes: |-
   **Changes**
   - Improve Zigbee connection stability to reduce unexpected disconnections, and improve reconnection speed and success rate after going offline
   - Add support for configuring the external switch trigger mode (edge or pulse) over Zigbee
+disabled: true
