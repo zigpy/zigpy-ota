@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 128
+**Total firmware images:** 127 enabled + 1 disabled
 
 ## aeotec
 
@@ -1003,7 +1003,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 ## sonoff
 
-### `1286-0004-00001102_7ef4ed.ota`
+### `1286-0004-00001102_7ef4ed.ota` **[disabled]**
 
 - **Original File Name**: `stand_ota-file.ota`
 - **Manufacturer ID**: `0x1286` (4742)
