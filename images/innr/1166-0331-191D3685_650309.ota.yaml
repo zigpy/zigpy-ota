@@ -6,8 +6,6 @@ pull_request: 12
 release_notes: |-
   This updates the Innr SP 240 smart plug to firmware version 1.9.29.
 
-  **Note:** Please reload ZHA or restart Home Assistant shortly after this update is fully applied to avoid an incorrectly increased "summation delivered" state.
-
   **Note:** The relay may turn on or off during the upgrade process.
 
   **Changes compared to version 1.7.23 and older**
