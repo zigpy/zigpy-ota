@@ -2,6 +2,7 @@
 file_name: 1286-0384-00001106_700949.ota
 source_file_name: ota_901z_8258_1.1.6.bin
 source_url: https://github.com/user-attachments/files/36485438/ota_901z_8258_1.1.6.zip
+pull_request: 449
 release_notes: |-
   Sonoff TRV-ZBT firmware version 1.1.6, built on December 11, 2026.
 
