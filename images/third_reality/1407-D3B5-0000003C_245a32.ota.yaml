@@ -1,0 +1,12 @@
+# OTA metadata
+file_name: 1407-D3B5-0000003C_245a32.ota
+source_file_name: 3RDP01072Z_ZHA_060_20261217_061327.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_060_20261217_061327.ota
+release_notes: |-
+  This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.60.
+
+  **Changes**
+  - Add private attribute: metering only mode
+  - Add current overload alarm:
+    - When the total current of both channels exceeds 16 A for 2 minutes, the channel with the higher current is forced off.
+    - When the total current of both channels exceeds 20 A for 10 seconds, the channel with the higher current is forced off.
