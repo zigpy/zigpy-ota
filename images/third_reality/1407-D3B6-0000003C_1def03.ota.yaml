@@ -1,0 +1,13 @@
+# OTA metadata
+file_name: 1407-D3B6-0000003C_1def03.ota
+source_file_name: 3RWP01073Z_ZHA_060_20261217_062136.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RWP01073Z_ZHA_060_20261217_062136.ota
+pull_request: 444
+release_notes: |-
+  This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.60.
+
+  **Changes**
+  - Add private attribute: metering only mode
+  - Add current overload alarm:
+    - When the total current of both channels exceeds 16 A for 2 minutes, the channel with the higher current is forced off.
+    - When the total current of both channels exceeds 20 A for 10 seconds, the channel with the higher current is forced off.
