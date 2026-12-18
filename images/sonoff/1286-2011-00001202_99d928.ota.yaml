@@ -2,6 +2,7 @@
 file_name: 1286-2011-00001202_99d928.ota
 source_file_name: mini-zbrbs_v1.2.2.ota
 source_url: https://github.com/user-attachments/files/36541167/mini-zbrbs_v1.2.2.zip
+pull_request: 452
 release_notes: |-
   Improvements
   1. Fixed an external switch issue introduced in firmware version V1.2.1.
