@@ -2,6 +2,7 @@
 file_name: 1407-D3C1-00000011_8af51d.ota
 source_file_name: 3RTHS0324Z_ZHA_017_20261221_010316.ota
 source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RTHS0324Z_ZHA_017_20261221_010316.ota
+pull_request: 455
 release_notes: |-
   This updates the ThirdReality T&H Sensor Lite Gen2 (3RTHS0324Z) to v1.00.17.
 
