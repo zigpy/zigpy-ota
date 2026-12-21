@@ -1,0 +1,12 @@
+# OTA metadata
+file_name: 1407-D407-00000007_1a087d.ota
+source_file_name: 3RAS1098Z_ZHA_007_20261221_022724.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RAS1098Z_ZHA_007_20261221_022724.ota
+release_notes: |-
+  This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.07.
+
+  **Changes**
+  - Fixed the issue where the long-long press function did not work. SAS-17: The button becomes unresponsive after a long-long press (Closed).
+  - Fixed the issue where the volume could only be updated in burglar mode. SAS-19: Volume setting issue (Closed).
+  - When a water or fire alarm is received, the siren sounds continuously for 10 minutes and 30 seconds. If a new alarm is received, the sounding duration is reset. If no alarm is received, the siren stops sounding when the time expires.
+  - When the siren receives a network-leave notification from the keypad, it plays a notification tone.
