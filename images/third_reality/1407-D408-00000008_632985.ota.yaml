@@ -1,0 +1,15 @@
+# OTA metadata
+file_name: 1407-D408-00000008_632985.ota
+source_file_name: 3RAK1099Z_ZHA_008_20261221_023205.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RAK1099Z_ZHA_008_20261221_023205.ota
+release_notes: |-
+  This updates the ThirdReality Smart Alarm Keypad (3RAK1099Z) to v1.00.08.
+
+  **Changes**
+  - The keypad's Away wait time has been changed from 15 s to 60 s. During this period, a single press of the Delete key cancels the current operation; other keys are ignored.
+  - Added `Err` indications; these are all for now, and more will be added later as needed. SAK-23: Add error code display function (Started).
+  - Night arming and Home arming are treated as the same mode.
+  - When entering the password for setting or disarming, the keypad displays `Err5` after a total of 3 incorrect entries, then locks for 300 s. At 6 cumulative errors, the lockout is 600 s. At 9 or more cumulative errors, each lockout is 1200 s. The lockout time and cumulative error count are stored locally and are cleared only after the correct password is entered. If power is lost or the keypad restarts during lockout, the previous lockout time continues. SAK-21: Add wrong-password lockout function (Started).
+  - Before manually leaving the network, the keypad sends a network-leave notification to the siren (Basic cluster, attribute ID `0x0012`).
+  - Removed resetting via the 0 key. Reset is now initiated by pressing and holding Setup + Delete for 5 s: the screen lights up fully and enters reset mode, then a 600 s countdown starts. When the countdown ends, the reset is successful, the password is cleared, and the device leaves the network. During the countdown, the reset can be canceled by entering the password and pressing Delete. If the device restarts during the countdown, the reset is canceled.
+  - After the password is cleared, the screen displays `----` on power-up to prompt the user to set a password. If no password is set, the device can be armed but cannot be disarmed.
