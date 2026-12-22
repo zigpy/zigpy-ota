@@ -1,0 +1,14 @@
+# OTA metadata
+file_name: 1407-D3BF-0000001C_4b2987.ota
+source_file_name: 3RSM0347Z_ZHA_028_20261222_092206.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RSM0347Z_ZHA_028_20261222_092206.ota
+pull_request: 461
+release_notes: |-
+  This updates the ThirdReality Smart Soil Moisture Sensor Gen2 (3RSM0347Z) to v1.00.28.
+
+  **Changes**
+  - Optimized the network-join sampling time for temperature, humidity, and battery: sample immediately after joining the network (100 ms timer).
+  - Fixed the stack overflow caused by entering 65535 simultaneously in zigbee2mqtt (z2m).
+  - Removed the switch between install code joining and normal joining.
+  - After an abnormal OTA reboot (offline reconnect), enter slow poll after 30 s.
+  - When the configuration table is empty 10 seconds after joining the network, add the config report table and binding table.
