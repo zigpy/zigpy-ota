@@ -1,0 +1,9 @@
+# OTA metadata
+file_name: 1407-D3B5-0000003E_37c5c5.ota
+source_file_name: 3RDP01072Z_ZHA_062_20261223_072954.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_062_20261223_072954.ota
+release_notes: |-
+  This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.62.
+
+  **Changes**
+  - Use a separate suspended task for the overload light effect instead of a timer.
