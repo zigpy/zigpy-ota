@@ -2,6 +2,7 @@
 file_name: 1286-0806-00002202_fb3917.ota
 source_file_name: SN-MG22-ZB01P-01-v2.2.2.ota
 source_url: https://github.com/user-attachments/files/36805271/SN-MG22-ZB01P-01-v2.2.2.ota.zip
+pull_request: 469
 release_notes: |-
   This updates the SONOFF SNZB-01P Zigbee Wireless Switch to firmware version 2.2.2.
 
