@@ -2,6 +2,7 @@
 file_name: 1407-D408-00000008_632985.ota
 source_file_name: 3RAK1099Z_ZHA_008_20261221_023205.ota
 source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RAK1099Z_ZHA_008_20261221_023205.ota
+pull_request: 459
 release_notes: |-
   This updates the ThirdReality Smart Alarm Keypad (3RAK1099Z) to v1.00.08.
 
