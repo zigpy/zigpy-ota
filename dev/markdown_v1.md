@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 137 enabled + 1 disabled
+**Total firmware images:** 138 enabled + 1 disabled
 
 ## aeotec
 
@@ -2278,7 +2278,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.52.
 - **Pull Request**: [#190](https://github.com/zigpy/zigpy-ota/pull/190)
 
-### `1407-D3B5-0000003C_245a32.ota`
+### `1407-D3B5-0000003C_245a32.ota` **[stale]**
 
 - **Original File Name**: `3RDP01072Z_ZHA_060_20261217_061327.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2301,6 +2301,29 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > - Add a metering only mode
 > - Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds
 - **Pull Request**: [#445](https://github.com/zigpy/zigpy-ota/pull/445)
+
+### `1407-D3B5-0000003E_37c5c5.ota`
+
+- **Original File Name**: `3RDP01072Z_ZHA_062_20261223_072954.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD3B5` (54197)
+- **File Version**: `0x0000003E` (62)
+- **File Size**: 291,142 bytes
+- **Checksum SHA3-256**: `37c5c55dfa09ce41f6a949c266ebd344dca24a4f73298cbdce88191ab3ee847b`
+- **Checksum SHA512**: `fc185bd7c35e8cd3307f55b6b469bf4e6471b5c3bb191d7bdf09c0e849bb195007a8a347b43e1ed4df39749f7719b8558ee9afaa4a8bd47c7bc5fb8c1c3d0c3a`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B5-0000003E_37c5c5.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_062_20261223_072954.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.62.
+> 
+> **Changes**
+> - Improve internal handling of the overload LED effect
+- **Pull Request**: [#466](https://github.com/zigpy/zigpy-ota/pull/466)
 
 ### `1407-D3B6-00000034_6cac97.ota` **[stale]**
 

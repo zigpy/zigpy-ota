@@ -1042,16 +1042,16 @@
         "hardwareVersionMax": 65520
     },
     {
-        "fileName": "1407-D3B5-0000003C_245a32.ota",
-        "fileVersion": 60,
-        "fileSize": 290458,
-        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B5-0000003C_245a32.ota",
+        "fileName": "1407-D3B5-0000003E_37c5c5.ota",
+        "fileVersion": 62,
+        "fileSize": 291142,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B5-0000003E_37c5c5.ota",
         "imageType": 54197,
         "manufacturerCode": 5127,
-        "sha512": "d30c2f72e9788fe798ccd035c5c942d68d1e1399f2bbd51d2faad995e7a3384289db80132540fa7d1d090632e1512698f09c102b56bb1e7c0efd9fd1c3f9d2c7",
+        "sha512": "fc185bd7c35e8cd3307f55b6b469bf4e6471b5c3bb191d7bdf09c0e849bb195007a8a347b43e1ed4df39749f7719b8558ee9afaa4a8bd47c7bc5fb8c1c3d0c3a",
         "otaHeaderString": "thirdreality",
-        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_060_20261217_061327.ota",
-        "releaseNotes": "This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.60.\n\n**Changes**\n- Add a metering only mode\n- Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds",
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_062_20261223_072954.ota",
+        "releaseNotes": "This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.62.\n\n**Changes**\n- Improve internal handling of the overload LED effect",
         "hardwareVersionMin": 0,
         "hardwareVersionMax": 65520
     },
