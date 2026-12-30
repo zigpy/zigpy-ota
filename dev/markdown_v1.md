@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 134 enabled + 1 disabled
+**Total firmware images:** 135 enabled + 1 disabled
 
 ## aeotec
 
@@ -2278,7 +2278,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.52.
 - **Pull Request**: [#190](https://github.com/zigpy/zigpy-ota/pull/190)
 
-### `1407-D3B6-00000034_6cac97.ota`
+### `1407-D3B6-00000034_6cac97.ota` **[stale]**
 
 - **Original File Name**: `3RWP01073Z_ZHA_052_20260629_064655.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2297,6 +2297,30 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.52.
 - **Pull Request**: [#191](https://github.com/zigpy/zigpy-ota/pull/191)
+
+### `1407-D3B6-0000003C_1def03.ota`
+
+- **Original File Name**: `3RWP01073Z_ZHA_060_20261217_062136.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD3B6` (54198)
+- **File Version**: `0x0000003C` (60)
+- **File Size**: 290,382 bytes
+- **Checksum SHA3-256**: `1def03e3fd01aa701eed8f9ced0692506f3aee5803d72a21c7664c5b4f55d97c`
+- **Checksum SHA512**: `3d0e62a52e48e6dd6eabe2399fb2b16df99244051e033d94dc04aefb6536ef3b2c856e811e148ca85dc96562059b3c17ad6f96f3ac0d2d4517126e032c2b2e83`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B6-0000003C_1def03.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RWP01073Z_ZHA_060_20261217_062136.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.60.
+> 
+> **Changes**
+> - Add a metering only mode
+> - Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds
+- **Pull Request**: [#444](https://github.com/zigpy/zigpy-ota/pull/444)
 
 ### `1407-D3B9-00000014_44fad6.ota`
 
