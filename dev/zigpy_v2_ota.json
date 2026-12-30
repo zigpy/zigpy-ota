@@ -1138,6 +1138,21 @@
             "max_hardware_version": 65520
         },
         {
+            "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3BD-0000003F_c44a9c.ota",
+            "manufacturer_id": 5127,
+            "image_type": 54205,
+            "file_version": 63,
+            "file_size": 285854,
+            "checksum": "sha3-256:c44a9c93f54d939a08b582bcd344d6b61a1fd33324d94b50168da74dbcbad8b5",
+            "release_notes": "This updates the ThirdReality Smart Plug Gen3 (3RSP02064Z, hardware revision 0xD3BD) to v1.00.63.\n\n**Changes**\n- Turn the plug off when the current stays above 16 A for 30 seconds or above 20 A for 5 seconds, including in metering only mode. To restore power, briefly press the plug's button, or unplug it and plug it back in. In metering only mode, the button only works after turning that mode off.\n- Flash the red and green LEDs as an over-current alert\n- Fix the countdown timer not working after the physical button was re-enabled\n- Improve metering only mode\n- Report current, voltage, and power promptly after power is restored\n- Report current, power, and power factor as zero when the plug is turned off\n- Adjust the relay's zero-crossing delay automatically to the mains frequency on plugs with the BL0943 metering chip\n- Use a separate zero-crossing delay for each metering chip variant (BL0942 and BL0943)",
+            "release_url": "https://github.com/zigpy/zigpy-ota/pull/367",
+            "model_names": [
+                "3RSP02064Z"
+            ],
+            "min_hardware_version": 0,
+            "max_hardware_version": 65520
+        },
+        {
             "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3BE-0000002F_0f77f7.ota",
             "manufacturer_id": 5127,
             "image_type": 54206,

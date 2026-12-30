@@ -1084,16 +1084,16 @@
         "hardwareVersionMax": 65520
     },
     {
-        "fileName": "1407-D3BD-00000038_c88d72.ota",
-        "fileVersion": 56,
-        "fileSize": 282386,
-        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3BD-00000038_c88d72.ota",
+        "fileName": "1407-D3BD-0000003F_c44a9c.ota",
+        "fileVersion": 63,
+        "fileSize": 285854,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3BD-0000003F_c44a9c.ota",
         "imageType": 54205,
         "manufacturerCode": 5127,
-        "sha512": "3a933d01a1deea94759cd72d0b5c91c809b8d43f930b29c66fcf075041f648928ae33ef207395b795050c1748b48d72537befe63c18761183a7e8b862d1773eb",
+        "sha512": "f53bf98c996a2acd373146c90c2a56d374aee95a84b9b8cda20ff4bd614a460e6c486d63d01431376b0c9a3a2697dafb065c99a30052030d3fb063caa82a7d6a",
         "otaHeaderString": "thirdreality",
-        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RSP02064Z_ZHA_056_20260803_013340.ota",
-        "releaseNotes": "This updates the ThirdReality Smart Plug Gen3 (3RSP02064Z, hardware revision 0xD3BD) to v1.00.56.\n\n**Changes**\n- Restore the configured LED brightness after a power cycle",
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RSP02064Z_ZHA_063_20260928_085645.ota",
+        "releaseNotes": "This updates the ThirdReality Smart Plug Gen3 (3RSP02064Z, hardware revision 0xD3BD) to v1.00.63.\n\n**Changes**\n- Turn the plug off when the current stays above 16 A for 30 seconds or above 20 A for 5 seconds, including in metering only mode. To restore power, briefly press the plug's button, or unplug it and plug it back in. In metering only mode, the button only works after turning that mode off.\n- Flash the red and green LEDs as an over-current alert\n- Fix the countdown timer not working after the physical button was re-enabled\n- Improve metering only mode\n- Report current, voltage, and power promptly after power is restored\n- Report current, power, and power factor as zero when the plug is turned off\n- Adjust the relay's zero-crossing delay automatically to the mains frequency on plugs with the BL0943 metering chip\n- Use a separate zero-crossing delay for each metering chip variant (BL0942 and BL0943)",
         "modelId": "3RSP02064Z",
         "hardwareVersionMin": 0,
         "hardwareVersionMax": 65520

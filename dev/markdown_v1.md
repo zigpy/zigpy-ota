@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 131 enabled + 1 disabled
+**Total firmware images:** 132 enabled + 1 disabled
 
 ## aeotec
 
@@ -2315,7 +2315,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Plug Gen3 (3RSP02064Z, hardware revision 0xD3BD) to v1.00.47.
 - **Pull Request**: [#149](https://github.com/zigpy/zigpy-ota/pull/149)
 
-### `1407-D3BD-00000038_c88d72.ota`
+### `1407-D3BD-00000038_c88d72.ota` **[stale]**
 
 - **Original File Name**: `3RSP02064Z_ZHA_056_20260803_013340.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2338,6 +2338,37 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > **Changes**
 > - Restore the configured LED brightness after a power cycle
 - **Pull Request**: [#229](https://github.com/zigpy/zigpy-ota/pull/229)
+
+### `1407-D3BD-0000003F_c44a9c.ota`
+
+- **Original File Name**: `3RSP02064Z_ZHA_063_20260928_085645.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD3BD` (54205)
+- **File Version**: `0x0000003F` (63)
+- **File Size**: 285,854 bytes
+- **Checksum SHA3-256**: `c44a9c93f54d939a08b582bcd344d6b61a1fd33324d94b50168da74dbcbad8b5`
+- **Checksum SHA512**: `f53bf98c996a2acd373146c90c2a56d374aee95a84b9b8cda20ff4bd614a460e6c486d63d01431376b0c9a3a2697dafb065c99a30052030d3fb063caa82a7d6a`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3BD-0000003F_c44a9c.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RSP02064Z_ZHA_063_20260928_085645.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+- **Model Names**: 3RSP02064Z
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Plug Gen3 (3RSP02064Z, hardware revision 0xD3BD) to v1.00.63.
+> 
+> **Changes**
+> - Turn the plug off when the current stays above 16 A for 30 seconds or above 20 A for 5 seconds, including in metering only mode. To restore power, briefly press the plug's button, or unplug it and plug it back in. In metering only mode, the button only works after turning that mode off.
+> - Flash the red and green LEDs as an over-current alert
+> - Fix the countdown timer not working after the physical button was re-enabled
+> - Improve metering only mode
+> - Report current, voltage, and power promptly after power is restored
+> - Report current, power, and power factor as zero when the plug is turned off
+> - Adjust the relay's zero-crossing delay automatically to the mains frequency on plugs with the BL0943 metering chip
+> - Use a separate zero-crossing delay for each metering chip variant (BL0942 and BL0943)
+- **Pull Request**: [#367](https://github.com/zigpy/zigpy-ota/pull/367)
 
 ### `1407-D3BE-0000002F_0f77f7.ota`
 
