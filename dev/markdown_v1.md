@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 129 enabled + 1 disabled
+**Total firmware images:** 130 enabled + 1 disabled
 
 ## aeotec
 
@@ -2338,7 +2338,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Plug E3 (3RSPE02065Z) to v1.00.47.
 - **Pull Request**: [#143](https://github.com/zigpy/zigpy-ota/pull/143)
 
-### `1407-D3BF-00000015_265b3e.ota`
+### `1407-D3BF-00000015_265b3e.ota` **[stale]**
 
 - **Original File Name**: `3RSM0347Z_ZHA_021_20260512_071259.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2357,6 +2357,33 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Smart Soil Moisture Sensor Gen2 (3RSM0347Z) to v1.00.21.
 - **Pull Request**: [#117](https://github.com/zigpy/zigpy-ota/pull/117)
+
+### `1407-D3BF-0000001C_4b2987.ota`
+
+- **Original File Name**: `3RSM0347Z_ZHA_028_20261222_092206.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD3BF` (54207)
+- **File Version**: `0x0000001C` (28)
+- **File Size**: 277,046 bytes
+- **Checksum SHA3-256**: `4b29875fd9665632672d933cb50cac88a03594be8b3b9a2568be6c8f6f4fd952`
+- **Checksum SHA512**: `d07a73f0e533ba9aad78b875cc03917944ca1d60dec6e7cd5cbff05c2fa40034f23407a2064b313bbd138c88a1ac09d08a5f86d436fdca8694adf876f9293886`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3BF-0000001C_4b2987.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RSM0347Z_ZHA_028_20261222_092206.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Soil Moisture Sensor Gen2 (3RSM0347Z) to v1.00.28.
+> 
+> **Changes**
+> - Measure temperature, humidity, and battery level immediately after joining the network
+> - Fix a stack overflow when multiple values are set to 65535 at the same time
+> - Remove the switch between install code joining and normal joining
+> - Enter slow polling 30 seconds after reconnecting following an abnormal OTA reboot
+> - Add default reporting and bindings if no reporting is configured 10 seconds after joining the network
+- **Pull Request**: [#461](https://github.com/zigpy/zigpy-ota/pull/461)
 
 ### `1407-D3C1-0000000F_dd668d.ota` **[stale]**
 
