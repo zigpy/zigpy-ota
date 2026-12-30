@@ -1,0 +1,22 @@
+# OTA metadata
+file_name: 1407-D408-00000008_632985.ota
+source_file_name: 3RAK1099Z_ZHA_008_20261221_023205.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RAK1099Z_ZHA_008_20261221_023205.ota
+release_notes: |-
+  This updates the ThirdReality Smart Alarm Keypad (3RAK1099Z) to v1.00.08.
+
+  **Changes**
+  - Send the password set on the keypad when arming and disarming, instead of always sending `1234`. In ZHA, set the same password as the master code in the "Alarm control panel options". Otherwise, ZHA rejects disarming from the keypad and triggers the alarm after 3 attempts.
+  - Require passwords to have 4 to 8 digits. A shorter password no longer works after the update. To set a new one, reset the keypad first (see below), which also removes it from the network, and pair it again.
+  - Set passwords with the Setup key: enter the new password and press Setup, then enter it again and press Setup. If a password is already set, press Setup first, then enter the old password and press Setup.
+  - Allow arming without entering the password
+  - Increase the Away wait time from 15 to 60 seconds. During this time, pressing Delete cancels the current operation, and other keys are ignored.
+  - Show error codes (`Err`) on the display
+  - Treat Night and Home arming as the same mode
+  - Lock the keypad and show `Err5` after wrong passwords when changing the password or disarming: for 5 minutes after 3 wrong entries in total, 10 minutes after 6, and 20 minutes each time from 9 onwards. The lockout continues after a restart or power loss, and the count is only cleared by entering the correct password.
+  - Notify the siren before the keypad is manually removed from the network
+  - Change how the keypad is reset: hold Setup + Delete for 5 seconds (instead of using the 0 key) until the screen lights up fully and a 10-minute countdown starts. When it ends, the password is cleared and the keypad leaves the network. To cancel, enter the password and press Setup, or restart the keypad.
+  - Show `----` on power-up if no password is set. Without a password, the keypad can be armed but not disarmed.
+  - Remove the fire alarm that was triggered by holding the Disarm key
+
+  **Note:** If you also use a ThirdReality Smart Alarm Siren, the keypad now only follows the siren and syncs its own state to Home Assistant every 20 minutes. Set the same password in ZHA (see above), and only arm and disarm with the keypad. If you disarm in Home Assistant, the keypad arms it again. If you arm in Home Assistant, or disarm with the keypad while the passwords don't match, the alarm is triggered in Home Assistant within about an hour.
