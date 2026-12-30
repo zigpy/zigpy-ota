@@ -1,0 +1,13 @@
+# OTA metadata
+file_name: 1286-0009-00001100_88fabc.ota
+source_file_name: zbm5-120-zed_v1.1.0.ota
+source_url: https://github.com/user-attachments/files/35774368/zbm5-120-zed_v1.1.0.zip
+pull_request: 434
+release_notes: |-
+  New Features and Improvements：
+  1.Added Relay Detachment, supporting single-click, double-click, and long-press events.
+  2.Added a Quick Single Click option for faster response.
+  3.Improved device performance.
+
+  Bug Fixes:
+  1.Fixed the issue where the relay separation function becomes ineffective due to group binding. Therefore, after upgrading to this OTA firmware, the device must be re-added to the Zigbee group.
