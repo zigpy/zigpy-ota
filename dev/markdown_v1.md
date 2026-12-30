@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 133 enabled + 1 disabled
+**Total firmware images:** 134 enabled + 1 disabled
 
 ## aeotec
 
@@ -2834,6 +2834,29 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Smart Alarm Keypad (3RAK1099Z) to v1.00.02.
 - **Pull Request**: [#209](https://github.com/zigpy/zigpy-ota/pull/209)
+
+### `1407-D410-0000003E_7a43cc.ota`
+
+- **Original File Name**: `3RWP2073Z_ZHA_062_20261225_005233.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD410` (54288)
+- **File Version**: `0x0000003E` (62)
+- **File Size**: 291,126 bytes
+- **Checksum SHA3-256**: `7a43cce4ad00a3bf527b13d45c8b49b5a8dd330493cfd180f9fe3234b1081c16`
+- **Checksum SHA512**: `31bc79e52c4d30c83e2694bf8897c9c8e7d7b07b8bda2382bf54bbc606c319273d57b201cf2204889616314c195d54791086483fa21a6087c3e470795300d674`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D410-0000003E_7a43cc.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RWP2073Z_ZHA_062_20261225_005233.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Wall Outlet PZ21 (3RWP2073Z) to v1.00.62.
+> 
+> **Changes**
+> - Improve internal handling of the overload LED effect
+- **Pull Request**: [#471](https://github.com/zigpy/zigpy-ota/pull/471)
 
 ## ubisys
 

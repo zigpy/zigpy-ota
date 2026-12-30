@@ -1253,6 +1253,20 @@
         "hardwareVersionMax": 65520
     },
     {
+        "fileName": "1407-D410-0000003E_7a43cc.ota",
+        "fileVersion": 62,
+        "fileSize": 291126,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D410-0000003E_7a43cc.ota",
+        "imageType": 54288,
+        "manufacturerCode": 5127,
+        "sha512": "31bc79e52c4d30c83e2694bf8897c9c8e7d7b07b8bda2382bf54bbc606c319273d57b201cf2204889616314c195d54791086483fa21a6087c3e470795300d674",
+        "otaHeaderString": "thirdreality",
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RWP2073Z_ZHA_062_20261225_005233.ota",
+        "releaseNotes": "This updates the ThirdReality Smart Wall Outlet PZ21 (3RWP2073Z) to v1.00.62.\n\n**Changes**\n- Improve internal handling of the overload LED effect",
+        "hardwareVersionMin": 0,
+        "hardwareVersionMax": 65520
+    },
+    {
         "fileName": "10F2-7B2C-01710470_bd38c1.ota",
         "fileVersion": 24183920,
         "fileSize": 240382,
