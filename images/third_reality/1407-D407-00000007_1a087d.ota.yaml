@@ -1,0 +1,13 @@
+# OTA metadata
+file_name: 1407-D407-00000007_1a087d.ota
+source_file_name: 3RAS1098Z_ZHA_007_20261221_022724.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RAS1098Z_ZHA_007_20261221_022724.ota
+pull_request: 457
+release_notes: |-
+  This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.07.
+
+  **Changes**
+  - Fix the button becoming unresponsive after a very long press
+  - Fix the volume only being adjustable in burglar mode
+  - Sound for up to 10 minutes and 30 seconds when a water or fire alarm is received, restarting the timer with each new alarm
+  - Play a notification tone when the keypad notifies the siren that it is leaving the network
