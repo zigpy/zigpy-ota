@@ -1,0 +1,29 @@
+# OTA metadata
+file_name: 1286-080E-00001101_1eee75.ota
+source_file_name: SN-TLSR8656-01M-01-v1.1.1.bin
+source_url: https://github.com/user-attachments/files/36912451/SN-TLSR8656-01M-01-v1.1.1.bin.zip
+pull_request: 474
+release_notes: |-
+  This updates the SONOFF SNZB-01M Smart Scene Button to firmware version 1.1.1.
+
+  **Changes**
+
+  - Added support for independently configuring the single-press action of each of the four buttons (endpoints 1–4) when controlling bound devices. This can be configured via the `SwitchActions` attribute (0x0010) in the On/Off Switch Configuration cluster (0x0007).
+    - `OnOff` (default): Alternates between On and Off, starting with On.
+    - `OffOn`: Alternates between Off and On, starting with Off.
+    - `ToggleToggle`: Sends a Toggle command on every single press.
+  - Improved the reliability of controlling multiple bound lights, including consecutive button presses and brightness adjustments.
+  - Improved the reliability of bound device control after reconnecting to the Zigbee network.
+  - Further optimized power consumption.
+
+  **Choosing the right SwitchActions setting**
+
+  For controlling multiple lights, we recommend `OnOff` or `OffOn`. These modes send explicit On or Off commands to all bound lights, helping keep them in the same state.
+
+  If a light is controlled through another device or automation, a button press may appear to have no effect because the light is already in the requested state.
+
+  For controlling a single light, we recommend `ToggleToggle`. Each single press reverses the light's current state, even if it was previously changed by another device or automation.
+manufacturer_names:
+  - SONOFF
+model_names:
+  - SNZB-01M
