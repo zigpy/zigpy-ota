@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 130 enabled + 1 disabled
+**Total firmware images:** 131 enabled + 1 disabled
 
 ## aeotec
 
@@ -1923,7 +1923,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Vibration Sensor (3RVS01031Z) to v1.00.55.
 - **Pull Request**: [#133](https://github.com/zigpy/zigpy-ota/pull/133)
 
-### `1233-D3D0-00000009_e469a4.ota`
+### `1233-D3D0-00000009_e469a4.ota` **[stale]**
 
 - **Original File Name**: `3RSB01085Z_ZHA_009_20260512_065536.ota`
 - **Manufacturer ID**: `0x1233` (4659)
@@ -1940,6 +1940,27 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Smart Button ZB2 (3RSB01085Z) to v1.00.09.
 - **Pull Request**: [#111](https://github.com/zigpy/zigpy-ota/pull/111)
+
+### `1233-D3D0-00000010_cda736.ota`
+
+- **Original File Name**: `3RSB01085Z_ZHA_016_20261228_063320.ota`
+- **Manufacturer ID**: `0x1233` (4659)
+- **Image Type**: `0xD3D0` (54224)
+- **File Version**: `0x00000010` (16)
+- **File Size**: 145,138 bytes
+- **Checksum SHA3-256**: `cda73639922d9110664235e63176559a02ffe960f1135ff15727e7ee87eae5ca`
+- **Checksum SHA512**: `e0dea77c67c83a1a55ea4dff848766913eae394fb79e35679e8b65c0addcb7f43bd9806af0f7315813e9c708eb64c800cd71d78c1b0bbbbe6cb8f1ca7b0f6afe`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1233-D3D0-00000010_cda736.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RSB01085Z_ZHA_016_20261228_063320.ota
+- **Header String**: `Telink OTA Sample Usage`
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Button ZB2 (3RSB01085Z) to v1.00.16.
+> 
+> **Changes**
+> - Fix unexpected restarts while the beeper is idle
+- **Pull Request**: [#476](https://github.com/zigpy/zigpy-ota/pull/476)
 
 ### `130D-0000-00000056_b2f39f.ota`
 

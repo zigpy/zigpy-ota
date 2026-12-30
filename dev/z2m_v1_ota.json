@@ -910,16 +910,16 @@
         "releaseNotes": "This updates the ThirdReality Smart Vibration Sensor (3RVS01031Z) to v1.00.55."
     },
     {
-        "fileName": "1233-D3D0-00000009_e469a4.ota",
-        "fileVersion": 9,
-        "fileSize": 143522,
-        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1233-D3D0-00000009_e469a4.ota",
+        "fileName": "1233-D3D0-00000010_cda736.ota",
+        "fileVersion": 16,
+        "fileSize": 145138,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1233-D3D0-00000010_cda736.ota",
         "imageType": 54224,
         "manufacturerCode": 4659,
-        "sha512": "701bef96bb1b245a077d57343d7c3883fd30e2786a77e864a7407fcfdd79daf9261a1045b7da235a7b3e069ebbf39820a55f0fe26b34dc03ea00eb5f6938b66f",
+        "sha512": "e0dea77c67c83a1a55ea4dff848766913eae394fb79e35679e8b65c0addcb7f43bd9806af0f7315813e9c708eb64c800cd71d78c1b0bbbbe6cb8f1ca7b0f6afe",
         "otaHeaderString": "Telink OTA Sample Usage",
-        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RSB01085Z_ZHA_009_20260512_065536.ota",
-        "releaseNotes": "This updates the ThirdReality Smart Button ZB2 (3RSB01085Z) to v1.00.09."
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RSB01085Z_ZHA_016_20261228_063320.ota",
+        "releaseNotes": "This updates the ThirdReality Smart Button ZB2 (3RSB01085Z) to v1.00.16.\n\n**Changes**\n- Fix unexpected restarts while the beeper is idle"
     },
     {
         "fileName": "130D-0000-00000056_b2f39f.ota",
