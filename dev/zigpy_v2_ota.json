@@ -1344,6 +1344,18 @@
             "max_hardware_version": 65520
         },
         {
+            "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D407-00000007_1a087d.ota",
+            "manufacturer_id": 5127,
+            "image_type": 54279,
+            "file_version": 7,
+            "file_size": 270998,
+            "checksum": "sha3-256:1a087de576502c720420191746d7407f39099dae747aa444d4983e893c38429d",
+            "release_notes": "This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.07.\n\n**Changes**\n- Fix the button becoming unresponsive after a very long press\n- Fix the volume only being adjustable in burglar mode\n- Sound for up to 10 minutes and 30 seconds when a water or fire alarm is received, restarting the timer with each new alarm\n- Play a notification tone when the keypad notifies the siren that it is leaving the network",
+            "release_url": "https://github.com/zigpy/zigpy-ota/pull/457",
+            "min_hardware_version": 0,
+            "max_hardware_version": 65520
+        },
+        {
             "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D408-00000002_6efd7e.ota",
             "manufacturer_id": 5127,
             "image_type": 54280,

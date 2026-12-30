@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 128 enabled + 1 disabled
+**Total firmware images:** 129 enabled + 1 disabled
 
 ## aeotec
 
@@ -2666,7 +2666,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Air Quality Sensor (3RAQ1096Z) to v1.00.17.
 - **Pull Request**: [#195](https://github.com/zigpy/zigpy-ota/pull/195)
 
-### `1407-D407-00000002_ee91ad.ota`
+### `1407-D407-00000002_ee91ad.ota` **[stale]**
 
 - **Original File Name**: `3RAS1098Z_ZHA_002_20260715_013037.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2685,6 +2685,32 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.02.
 - **Pull Request**: [#208](https://github.com/zigpy/zigpy-ota/pull/208)
+
+### `1407-D407-00000007_1a087d.ota`
+
+- **Original File Name**: `3RAS1098Z_ZHA_007_20261221_022724.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD407` (54279)
+- **File Version**: `0x00000007` (7)
+- **File Size**: 270,998 bytes
+- **Checksum SHA3-256**: `1a087de576502c720420191746d7407f39099dae747aa444d4983e893c38429d`
+- **Checksum SHA512**: `49254f9ffd381db67d0a0e3a746c5ac10115580b9e413034bd609d0edc7be0e541d866bd989e6ecd5207ef5521945b2279af269723074f230412bd1fa2e69e55`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D407-00000007_1a087d.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RAS1098Z_ZHA_007_20261221_022724.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.07.
+> 
+> **Changes**
+> - Fix the button becoming unresponsive after a very long press
+> - Fix the volume only being adjustable in burglar mode
+> - Sound for up to 10 minutes and 30 seconds when a water or fire alarm is received, restarting the timer with each new alarm
+> - Play a notification tone when the keypad notifies the siren that it is leaving the network
+- **Pull Request**: [#457](https://github.com/zigpy/zigpy-ota/pull/457)
 
 ### `1407-D408-00000002_6efd7e.ota`
 

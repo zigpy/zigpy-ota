@@ -1225,16 +1225,16 @@
         "hardwareVersionMax": 65520
     },
     {
-        "fileName": "1407-D407-00000002_ee91ad.ota",
-        "fileVersion": 2,
-        "fileSize": 264006,
-        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D407-00000002_ee91ad.ota",
+        "fileName": "1407-D407-00000007_1a087d.ota",
+        "fileVersion": 7,
+        "fileSize": 270998,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D407-00000007_1a087d.ota",
         "imageType": 54279,
         "manufacturerCode": 5127,
-        "sha512": "b4db4b76b12cbf2ce725577d0ada52fa77705c151f34abbb3fa332a493d5a90ca7f57ef4693c85f0cd3d7c414d832659dbb47da8800a0da41611ae105eda5d6d",
+        "sha512": "49254f9ffd381db67d0a0e3a746c5ac10115580b9e413034bd609d0edc7be0e541d866bd989e6ecd5207ef5521945b2279af269723074f230412bd1fa2e69e55",
         "otaHeaderString": "thirdreality",
-        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RAS1098Z_ZHA_002_20260715_013037.ota",
-        "releaseNotes": "This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.02.",
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RAS1098Z_ZHA_007_20261221_022724.ota",
+        "releaseNotes": "This updates the ThirdReality Smart Alarm Siren (3RAS1098Z) to v1.00.07.\n\n**Changes**\n- Fix the button becoming unresponsive after a very long press\n- Fix the volume only being adjustable in burglar mode\n- Sound for up to 10 minutes and 30 seconds when a water or fire alarm is received, restarting the timer with each new alarm\n- Play a notification tone when the keypad notifies the siren that it is leaving the network",
         "hardwareVersionMin": 0,
         "hardwareVersionMax": 65520
     },
