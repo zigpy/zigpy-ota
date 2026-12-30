@@ -1,0 +1,28 @@
+# OTA metadata
+file_name: 1286-0806-00002202_fb3917.ota
+source_file_name: SN-MG22-ZB01P-01-v2.2.2.ota
+source_url: https://github.com/user-attachments/files/36805271/SN-MG22-ZB01P-01-v2.2.2.ota.zip
+pull_request: 469
+release_notes: |-
+  This updates the SONOFF SNZB-01P Zigbee Wireless Switch to firmware version 2.2.2.
+
+  **Changes**
+
+  - Added Zigbee binding support for direct control of lights and groups.
+    - Single press: Alternates between On and Off commands by default.
+    - Long press: Alternates between increasing and decreasing brightness on successive long presses. Release the button to stop dimming.
+  - Added support for configuring the `SwitchActions` attribute (0x0010) in the On/Off Switch Configuration cluster (0x0007).
+    - `OnOff` (default): Alternates between On and Off, starting with On.
+    - `OffOn`: Alternates between Off and On, starting with Off.
+    - `ToggleToggle`: Sends a Toggle command on every single press.
+  - Further optimized power consumption.
+
+  **Choosing the right SwitchActions setting**
+
+  For controlling multiple lights, we recommend `OnOff` or `OffOn`. These modes send explicit On or Off commands to all bound lights, helping keep them in the same state.
+
+  If a light is controlled through another device or automation, a button press may appear to have no effect because the light is already in the requested state.
+
+  For controlling a single light, we recommend `ToggleToggle`. Each press reverses the light's current state, even if it was previously changed by another device or automation.
+model_names:
+  - SNZB-01P
