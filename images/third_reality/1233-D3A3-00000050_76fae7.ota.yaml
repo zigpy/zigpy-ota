@@ -1,0 +1,12 @@
+# OTA metadata
+file_name: 1233-D3A3-00000050_76fae7.ota
+source_file_name: 3RWS18BZ_ZHA_080_20261021_080915.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RWS18BZ_ZHA_080_20261021_080915.ota
+release_notes: |-
+  This updates the ThirdReality Water Leak Sensor (3RWS18BZ) to v1.00.80.
+
+  **Changes**
+  - Fix excessive `OnOff` attribute reports. Each state change is now reported once.
+  - Fix errors when reconfiguring the sensor or setting up battery percentage reporting
+  - Improve IAS Zone enrollment to follow the Zigbee standard
+  - Turn the red LED on at full brightness once the button has been held long enough to reset. Release the button to reset the sensor.
