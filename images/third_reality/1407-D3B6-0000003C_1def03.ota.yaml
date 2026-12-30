@@ -1,0 +1,10 @@
+# OTA metadata
+file_name: 1407-D3B6-0000003C_1def03.ota
+source_file_name: 3RWP01073Z_ZHA_060_20261217_062136.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RWP01073Z_ZHA_060_20261217_062136.ota
+release_notes: |-
+  This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.60.
+
+  **Changes**
+  - Add a metering only mode
+  - Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds
