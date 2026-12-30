@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 127 enabled + 1 disabled
+**Total firmware images:** 128 enabled + 1 disabled
 
 ## aeotec
 
@@ -2358,7 +2358,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Soil Moisture Sensor Gen2 (3RSM0347Z) to v1.00.21.
 - **Pull Request**: [#117](https://github.com/zigpy/zigpy-ota/pull/117)
 
-### `1407-D3C1-0000000F_dd668d.ota`
+### `1407-D3C1-0000000F_dd668d.ota` **[stale]**
 
 - **Original File Name**: `3RTHS0324Z_ZHA_015_20260512_073649.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2377,6 +2377,31 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality T&H Sensor Lite Gen2 (3RTHS0324Z) to v1.00.15.
 - **Pull Request**: [#129](https://github.com/zigpy/zigpy-ota/pull/129)
+
+### `1407-D3C1-00000011_8af51d.ota`
+
+- **Original File Name**: `3RTHS0324Z_ZHA_017_20261221_010316.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD3C1` (54209)
+- **File Version**: `0x00000011` (17)
+- **File Size**: 276,070 bytes
+- **Checksum SHA3-256**: `8af51dd92ec83152c09b50228b841bb53be4a16230e3c7c7fb3a5bd9db38da23`
+- **Checksum SHA512**: `6a224ec01d3c1d5bcb5824e0e0daec8be3dfe9d48e09ead51cccdd4f7d5b4905f519fc6307d5060dad3b77b55345631c8eb698a9fe6a90d14f3304851eaf961b`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3C1-00000011_8af51d.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RTHS0324Z_ZHA_017_20261221_010316.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality T&H Sensor Lite Gen2 (3RTHS0324Z) to v1.00.17.
+> 
+> **Changes**
+> - Add an install code mode
+> - Improve handling of sudden changes in readings
+> - Fix the battery level not being reported
+- **Pull Request**: [#455](https://github.com/zigpy/zigpy-ota/pull/455)
 
 ### `1407-D3C2-00000011_8af5e2.ota` **[stale]**
 

@@ -1164,6 +1164,18 @@
             "max_hardware_version": 65520
         },
         {
+            "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3C1-00000011_8af51d.ota",
+            "manufacturer_id": 5127,
+            "image_type": 54209,
+            "file_version": 17,
+            "file_size": 276070,
+            "checksum": "sha3-256:8af51dd92ec83152c09b50228b841bb53be4a16230e3c7c7fb3a5bd9db38da23",
+            "release_notes": "This updates the ThirdReality T&H Sensor Lite Gen2 (3RTHS0324Z) to v1.00.17.\n\n**Changes**\n- Add an install code mode\n- Improve handling of sudden changes in readings\n- Fix the battery level not being reported",
+            "release_url": "https://github.com/zigpy/zigpy-ota/pull/455",
+            "min_hardware_version": 0,
+            "max_hardware_version": 65520
+        },
+        {
             "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3C2-00000011_8af5e2.ota",
             "manufacturer_id": 5127,
             "image_type": 54210,
