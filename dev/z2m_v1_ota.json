@@ -1056,16 +1056,16 @@
         "hardwareVersionMax": 65520
     },
     {
-        "fileName": "1407-D3B6-0000003C_1def03.ota",
-        "fileVersion": 60,
-        "fileSize": 290382,
-        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B6-0000003C_1def03.ota",
+        "fileName": "1407-D3B6-0000003E_6e558f.ota",
+        "fileVersion": 62,
+        "fileSize": 291174,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B6-0000003E_6e558f.ota",
         "imageType": 54198,
         "manufacturerCode": 5127,
-        "sha512": "3d0e62a52e48e6dd6eabe2399fb2b16df99244051e033d94dc04aefb6536ef3b2c856e811e148ca85dc96562059b3c17ad6f96f3ac0d2d4517126e032c2b2e83",
+        "sha512": "44a8b73ec0302a084c97666eda8c36f674235693528edf71204d760d4f15a1f9961eb26bfbcb7dee4e8a04275d4ca6a76342f294c35fcc4a73618c4674917138",
         "otaHeaderString": "thirdreality",
-        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RWP01073Z_ZHA_060_20261217_062136.ota",
-        "releaseNotes": "This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.60.\n\n**Changes**\n- Add a metering only mode\n- Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds",
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RWP01073Z_ZHA_062_20261223_072856.ota",
+        "releaseNotes": "This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.62.\n\n**Changes**\n- Improve internal handling of the overload LED effect",
         "hardwareVersionMin": 0,
         "hardwareVersionMax": 65520
     },

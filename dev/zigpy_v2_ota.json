@@ -1130,6 +1130,18 @@
             "max_hardware_version": 65520
         },
         {
+            "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B6-0000003E_6e558f.ota",
+            "manufacturer_id": 5127,
+            "image_type": 54198,
+            "file_version": 62,
+            "file_size": 291174,
+            "checksum": "sha3-256:6e558f4464d5435c164d3c30285f69488ea1443275cdc601294f126b1e94a525",
+            "release_notes": "This updates the ThirdReality Smart Wall Outlet ZW1 (3RWP01073Z) to v1.00.62.\n\n**Changes**\n- Improve internal handling of the overload LED effect",
+            "release_url": "https://github.com/zigpy/zigpy-ota/pull/465",
+            "min_hardware_version": 0,
+            "max_hardware_version": 65520
+        },
+        {
             "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B9-00000014_44fad6.ota",
             "manufacturer_id": 5127,
             "image_type": 54201,
