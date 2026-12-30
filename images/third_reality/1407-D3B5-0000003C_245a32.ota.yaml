@@ -1,0 +1,11 @@
+# OTA metadata
+file_name: 1407-D3B5-0000003C_245a32.ota
+source_file_name: 3RDP01072Z_ZHA_060_20261217_061327.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_060_20261217_061327.ota
+pull_request: 445
+release_notes: |-
+  This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.60.
+
+  **Changes**
+  - Add a metering only mode
+  - Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds
