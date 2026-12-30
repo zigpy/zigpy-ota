@@ -1,0 +1,18 @@
+# OTA metadata
+file_name: 1286-200E-00001008_41b0a2.ota
+source_file_name: SN-TLSR8258-TP-01-v1.0.8.ota
+source_url: https://github.com/user-attachments/files/35589103/SN-TLSR8258-TP-01-v1.0.8.zip
+pull_request: 426
+release_notes: |-
+  Update the SONOFF TP-WGZBA thermostat to firmware version 1.0.8.
+
+  - Set the temperature reporting threshold to 0.1 °C.
+  - Add support for switching the default display page.
+  - Expose radar-related entities.
+  - Add valve anti-stuck protection.
+  - Add Holiday mode.
+  - Fix abnormal NTC temperature jumps.
+manufacturer_names:
+  - SONOFF
+model_names:
+  - TP-WGZBA
