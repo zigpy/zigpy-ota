@@ -1094,6 +1094,18 @@
             "max_hardware_version": 65520
         },
         {
+            "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B5-0000003C_245a32.ota",
+            "manufacturer_id": 5127,
+            "image_type": 54197,
+            "file_version": 60,
+            "file_size": 290458,
+            "checksum": "sha3-256:245a32726b721f5bf7624c4801fa3319e84c30d2409c00ffb37fe9deca9bb546",
+            "release_notes": "This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.60.\n\n**Changes**\n- Add a metering only mode\n- Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds",
+            "release_url": "https://github.com/zigpy/zigpy-ota/pull/445",
+            "min_hardware_version": 0,
+            "max_hardware_version": 65520
+        },
+        {
             "binary_url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B6-00000034_6cac97.ota",
             "manufacturer_id": 5127,
             "image_type": 54198,

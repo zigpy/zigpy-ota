@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 135 enabled + 1 disabled
+**Total firmware images:** 136 enabled + 1 disabled
 
 ## aeotec
 
@@ -2258,7 +2258,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.42.
 - **Pull Request**: [#141](https://github.com/zigpy/zigpy-ota/pull/141)
 
-### `1407-D3B5-00000034_1d2971.ota`
+### `1407-D3B5-00000034_1d2971.ota` **[stale]**
 
 - **Original File Name**: `3RDP01072Z_ZHA_052_20260629_064255.ota`
 - **Manufacturer ID**: `0x1407` (5127)
@@ -2277,6 +2277,30 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.52.
 - **Pull Request**: [#190](https://github.com/zigpy/zigpy-ota/pull/190)
+
+### `1407-D3B5-0000003C_245a32.ota`
+
+- **Original File Name**: `3RDP01072Z_ZHA_060_20261217_061327.ota`
+- **Manufacturer ID**: `0x1407` (5127)
+- **Image Type**: `0xD3B5` (54197)
+- **File Version**: `0x0000003C` (60)
+- **File Size**: 290,458 bytes
+- **Checksum SHA3-256**: `245a32726b721f5bf7624c4801fa3319e84c30d2409c00ffb37fe9deca9bb546`
+- **Checksum SHA512**: `d30c2f72e9788fe798ccd035c5c942d68d1e1399f2bbd51d2faad995e7a3384289db80132540fa7d1d090632e1512698f09c102b56bb1e7c0efd9fd1c3f9d2c7`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1407-D3B5-0000003C_245a32.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RDP01072Z_ZHA_060_20261217_061327.ota
+- **Header String**: `thirdreality`
+- **Min Hardware Version**: `0x0000` (0)
+- **Max Hardware Version**: `0xFFF0` (65520)
+
+**Release Notes:**
+
+> This updates the ThirdReality Smart Dual Plug ZP1 (3RDP01072Z) to v1.00.60.
+> 
+> **Changes**
+> - Add a metering only mode
+> - Turn off the outlet with the higher current when the combined current of both outlets stays above 16 A for 2 minutes or above 20 A for 10 seconds
+- **Pull Request**: [#445](https://github.com/zigpy/zigpy-ota/pull/445)
 
 ### `1407-D3B6-00000034_6cac97.ota` **[stale]**
 
