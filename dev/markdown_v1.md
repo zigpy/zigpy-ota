@@ -3,7 +3,7 @@
 This is a human-readable index of all OTA firmware images in the zigpy-ota repository.
 
 **Channel:** dev\
-**Total firmware images:** 132 enabled + 1 disabled
+**Total firmware images:** 133 enabled + 1 disabled
 
 ## aeotec
 
@@ -1778,7 +1778,7 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 > - Remove the `OnOff` cluster
 - **Pull Request**: [#227](https://github.com/zigpy/zigpy-ota/pull/227)
 
-### `1233-D3A3-00000049_a99370.ota`
+### `1233-D3A3-00000049_a99370.ota` **[stale]**
 
 - **Original File Name**: `3RWS18BZ_ZHA_073_20260512_074532.ota`
 - **Manufacturer ID**: `0x1233` (4659)
@@ -1795,6 +1795,30 @@ This is a human-readable index of all OTA firmware images in the zigpy-ota repos
 
 > This updates the ThirdReality Water Leak Sensor (3RWS18BZ) to v1.00.73.
 - **Pull Request**: [#135](https://github.com/zigpy/zigpy-ota/pull/135)
+
+### `1233-D3A3-00000050_76fae7.ota`
+
+- **Original File Name**: `3RWS18BZ_ZHA_080_20261021_080915.ota`
+- **Manufacturer ID**: `0x1233` (4659)
+- **Image Type**: `0xD3A3` (54179)
+- **File Version**: `0x00000050` (80)
+- **File Size**: 151,666 bytes
+- **Checksum SHA3-256**: `76fae777b6bde41a63686b5351267301503464c079a72cc89e82b80692b6e6ca`
+- **Checksum SHA512**: `c13ee0e885a4b40b0261d89a6b7c77e4eb9e0af8ff08d83ccef3d452a61612b1d63081d9d349d92b0dfaf4f07ed04c1c421a25b0989b3bc3aebf26d5fce0fb57`
+- **Binary URL**: https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1233-D3A3-00000050_76fae7.ota
+- **Source URL**: https://s3.amazonaws.com/tr-ota-us-prod/3RWS18BZ_ZHA_080_20261021_080915.ota
+- **Header String**: `Telink OTA Sample Usage`
+
+**Release Notes:**
+
+> This updates the ThirdReality Water Leak Sensor (3RWS18BZ) to v1.00.80.
+> 
+> **Changes**
+> - Fix excessive `OnOff` attribute reports. Each state change is now reported once.
+> - Fix errors when reconfiguring the sensor or setting up battery percentage reporting
+> - Improve IAS Zone enrollment to follow the Zigbee standard
+> - Turn the red LED on at full brightness once the button has been held long enough to reset. Release the button to reset the sensor.
+- **Pull Request**: [#385](https://github.com/zigpy/zigpy-ota/pull/385)
 
 ### `1233-D3A5-00000024_0af2a8.ota`
 

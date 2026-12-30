@@ -787,16 +787,16 @@
         "releaseNotes": "This updates the ThirdReality Door Sensor (3RDS17BZ) to v1.00.69.\n\n**Changes**\n- Add VID and PID information to the device log\n- Improve health monitoring logging\n- Remove the `OnOff` cluster"
     },
     {
-        "fileName": "1233-D3A3-00000049_a99370.ota",
-        "fileVersion": 73,
-        "fileSize": 145586,
-        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1233-D3A3-00000049_a99370.ota",
+        "fileName": "1233-D3A3-00000050_76fae7.ota",
+        "fileVersion": 80,
+        "fileSize": 151666,
+        "url": "https://raw.githubusercontent.com/zigpy/zigpy-ota/dev/images/third_reality/1233-D3A3-00000050_76fae7.ota",
         "imageType": 54179,
         "manufacturerCode": 4659,
-        "sha512": "ac780d5d2bd0da487099210a5abd7137cf52179966194e5637059a1724c12eabce2cc53057a7b0b94be7c37426e4d22b1d71fb60aba27ef93e41286d75ee0f03",
+        "sha512": "c13ee0e885a4b40b0261d89a6b7c77e4eb9e0af8ff08d83ccef3d452a61612b1d63081d9d349d92b0dfaf4f07ed04c1c421a25b0989b3bc3aebf26d5fce0fb57",
         "otaHeaderString": "Telink OTA Sample Usage",
-        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RWS18BZ_ZHA_073_20260512_074532.ota",
-        "releaseNotes": "This updates the ThirdReality Water Leak Sensor (3RWS18BZ) to v1.00.73."
+        "originalUrl": "https://s3.amazonaws.com/tr-ota-us-prod/3RWS18BZ_ZHA_080_20261021_080915.ota",
+        "releaseNotes": "This updates the ThirdReality Water Leak Sensor (3RWS18BZ) to v1.00.80.\n\n**Changes**\n- Fix excessive `OnOff` attribute reports. Each state change is now reported once.\n- Fix errors when reconfiguring the sensor or setting up battery percentage reporting\n- Improve IAS Zone enrollment to follow the Zigbee standard\n- Turn the red LED on at full brightness once the button has been held long enough to reset. Release the button to reset the sensor."
     },
     {
         "fileName": "1233-D3A5-00000024_0af2a8.ota",
