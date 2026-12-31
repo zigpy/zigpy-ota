@@ -1,0 +1,11 @@
+# OTA metadata
+file_name: 1407-D40D-0000001D_e32e96.ota
+source_file_name: 3RFS1108Z_ZHA_029_20261231_013839.ota
+source_url: https://s3.amazonaws.com/tr-ota-us-prod/3RFS1108Z_ZHA_029_20261231_013839.ota
+pull_request: 478
+release_notes: |-
+  This updates the ThirdReality Smart Stove Sensor SZ20 (3RFS1108Z) to v1.00.29.
+
+  **Changes**
+  - Changed the 5 delay levels from 1 min, 2 min, 3 min, 5 min, 10 min to 1 min, 5 min, 30 min, 1 h, 2 h.
+  - The default delay is 5 min.
